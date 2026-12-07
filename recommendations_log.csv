@@ -509,3 +509,33 @@ date,ticker,name,sector,price,total_score,action
 2026-11-30,CPAY,"Corpay, Inc.",Technology,455.498,87,BUY
 2026-11-30,PODD,Insulet Corporation,Healthcare,137.39,87,BUY
 2026-11-30,ANTO.L,ANTOFAGASTA PLC ORD 5P,Basic Materials,2760.0,87,BUY
+2026-12-07,FICO,Fair Isaac Corporation,Technology,666.245,127,STRONG BUY
+2026-12-07,NVDA,NVIDIA Corporation,Technology,129.04,112,STRONG BUY
+2026-12-07,SNDK,Sandisk Corporation,Technology,91.2201,112,STRONG BUY
+2026-12-07,MU,"Micron Technology, Inc.",Technology,660.5959,107,STRONG BUY
+2026-12-07,APP,Applovin Corporation,Communication Services,396.41,107,STRONG BUY
+2026-12-07,FRES.L,FRESNILLO PLC ORD USD0.50,Basic Materials,2410.0,99,BUY
+2026-12-07,TSM,Taiwan Semiconductor Manufactur,Technology,340.15,97,BUY
+2026-12-07,TAL,TAL Education Group,Consumer Defensive,9.475,95,BUY
+2026-12-07,PBR,Petroleo Brasileiro S.A. Petrob,Energy,16.7276,94,BUY
+2026-12-07,EOG,"EOG Resources, Inc.",Energy,151.46,94,BUY
+2026-12-07,EDV.L,ENDEAVOUR MINING PLC ORD USD0.0,Basic Materials,3668.0,94,BUY
+2026-12-07,PBR-A,Petroleo Brasileiro S.A. Petrob,Energy,14.92,93,BUY
+2026-12-07,KMT,Kennametal Inc.,Industrials,22.62,93,BUY
+2026-12-07,NFLX,"Netflix, Inc.",Communication Services,58.56362,92,BUY
+2026-12-07,CRM,"Salesforce, Inc.",Technology,186.02,92,BUY
+2026-12-07,BLND.L,BRITISH LAND COMPANY PLC ORD 25,Real Estate,429.70526,92,BUY
+2026-12-07,OXY,Occidental Petroleum Corporatio,Energy,54.86,91,BUY
+2026-12-07,KLAC,KLA Corporation,Technology,138.805,91,BUY
+2026-12-07,YPF,YPF Sociedad Anonima,Energy,33.19,91,BUY
+2026-12-07,APA,APA Corporation,Energy,45.7,91,BUY
+2026-12-07,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,811.4,91,BUY
+2026-12-07,STX,Seagate Technology Holdings PLC,Technology,504.0,91,BUY
+2026-12-07,VG,"Venture Global, Inc.",Energy,11.97,90,BUY
+2026-12-07,ADBE,Adobe Inc.,Technology,224.965,90,BUY
+2026-12-07,BHARTIARTL.BO,BHARTI AIRTEL LTD.,Communication Services,2065.0,90,BUY
+2026-12-07,PR,Permian Resources Corporation,Energy,21.825,89,BUY
+2026-12-07,EXPE,"Expedia Group, Inc.",Consumer Cyclical,264.68,89,BUY
+2026-12-07,ITH.L,ITHACA ENERGY PLC ORD 1P,Energy,238.136,89,BUY
+2026-12-07,TXN,Texas Instruments Incorporated,Technology,275.265,88,BUY
+2026-12-07,NTAP,"NetApp, Inc.",Technology,169.845,88,BUY
