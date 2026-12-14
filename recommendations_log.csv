@@ -539,3 +539,33 @@ date,ticker,name,sector,price,total_score,action
 2026-12-07,ITH.L,ITHACA ENERGY PLC ORD 1P,Energy,238.136,89,BUY
 2026-12-07,TXN,Texas Instruments Incorporated,Technology,275.265,88,BUY
 2026-12-07,NTAP,"NetApp, Inc.",Technology,169.845,88,BUY
+2026-12-14,FICO,Fair Isaac Corporation,Technology,617.315,133,STRONG BUY
+2026-12-14,NVDA,NVIDIA Corporation,Technology,125.435,116,STRONG BUY
+2026-12-14,SNDK,Sandisk Corporation,Technology,87.95,109,STRONG BUY
+2026-12-14,MU,"Micron Technology, Inc.",Technology,770.84,106,STRONG BUY
+2026-12-14,APA,APA Corporation,Energy,39.775,101,STRONG BUY
+2026-12-14,HL,Hecla Mining Company,Basic Materials,11.825,99,BUY
+2026-12-14,TSM,Taiwan Semiconductor Manufactur,Technology,326.72,97,BUY
+2026-12-14,APP,Applovin Corporation,Communication Services,437.1799,97,BUY
+2026-12-14,EOG,"EOG Resources, Inc.",Energy,139.145,97,BUY
+2026-12-14,VG,"Venture Global, Inc.",Energy,10.595,96,BUY
+2026-12-14,EDV.L,ENDEAVOUR MINING PLC ORD USD0.0,Basic Materials,3498.0,96,BUY
+2026-12-14,PBR,Petroleo Brasileiro S.A. Petrob,Energy,15.47,95,BUY
+2026-12-14,PR,Permian Resources Corporation,Energy,19.15,95,BUY
+2026-12-14,PBR-A,Petroleo Brasileiro S.A. Petrob,Energy,13.725,95,BUY
+2026-12-14,NXPI,NXP Semiconductors N.V.,Technology,244.55,95,BUY
+2026-12-14,OXY,Occidental Petroleum Corporatio,Energy,49.303,94,BUY
+2026-12-14,KLAC,KLA Corporation,Technology,137.73,94,BUY
+2026-12-14,FRES.L,FRESNILLO PLC ORD USD0.50,Basic Materials,2275.0,94,BUY
+2026-12-14,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,782.54,93,BUY
+2026-12-14,INTU,Intuit Inc.,Technology,276.58,93,BUY
+2026-12-14,EXPE,"Expedia Group, Inc.",Consumer Cyclical,243.885,92,BUY
+2026-12-14,NTAP,"NetApp, Inc.",Technology,165.445,92,BUY
+2026-12-14,CRM,"Salesforce, Inc.",Technology,164.52,92,BUY
+2026-12-14,BLND.L,BRITISH LAND COMPANY PLC ORD 25,Real Estate,431.6,92,BUY
+2026-12-14,SOFI,"SoFi Technologies, Inc.",Financial Services,12.63,91,BUY
+2026-12-14,COP,ConocoPhillips,Energy,125.91,91,BUY
+2026-12-14,STX,Seagate Technology Holdings PLC,Technology,526.34,91,BUY
+2026-12-14,000660.KS,SK hynix,Technology,1191000.0,91,BUY
+2026-12-14,ADSK,"Autodesk, Inc.",Technology,227.345,90,BUY
+2026-12-14,CF,"CF Industries Holdings, Inc.",Basic Materials,108.07,90,BUY
